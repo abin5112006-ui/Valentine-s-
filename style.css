@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ffe6e6;
+  text-align: center;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+.page {
+  display: none;
+  padding: 30px;
+}
+
+.page.active {
+  display: block;
+}
+
+h1,h2,h3 {
+  color: #e60073;
+}
+
+button {
+  padding:10px 20px;
+  margin:5px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:#ff4d94;
+  color:white;
+}
+
+button:hover {
+  background:#e60073;
+}
+
+input {
+  padding:8px;
+  margin:5px;
+  border-radius:5px;
+  border:1px solid #e60073;
+}

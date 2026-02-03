@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine's Day Gift</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= Page 1 ================= -->
+<section id="page1" class="page active">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <p id="page1-placeholder">[Type your message here]</p>
+
+  <!-- Password to go next -->
+  <input type="password" id="password1" placeholder="Enter first password">
+  <button onclick="checkPassword1()">Unlock</button>
+  <p id="msg1"></p>
+
+  <!-- Music selector -->
+  <h3>Choose our song 🎵</h3>
+  <iframe src="https://open.spotify.com/embed/playlist/3cfyiQRxqXT6khuHFKaPTF?si=5SEEC3UtQoOy2Rdzk4dB4w&pt=03c630bd6f5a9e7341764fe26b80f9af" width="300" height="80" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+</section>
+
+<!-- ================= Page 2 ================= -->
+<section id="page2" class="page">
+  <h2>Secret Message Page</h2>
+  <p id="page2-placeholder">[Type your secret message here]</p>
+
+  <!-- Second password -->
+  <input type="password" id="password2" placeholder="Enter second password">
+  <button onclick="checkPassword2()">Unlock</button>
+  <p id="msg2"></p>
+
+  <!-- Valentine question -->
+  <h3>Will you be my Valentine? 💖</h3>
+  <button id="yesBtn" onclick="valentineAnswer('yes')">YES 💖</button>
+  <button id="noBtn" onclick="valentineAnswer('no')">NO 😭</button>
+  <div id="prankDiv"></div>
+</section>
+
+<!-- ================= Page 3 ================= -->
+<section id="page3" class="page">
+  <h2>Mini Quiz 📝</h2>
+  <p id="page3-placeholder">[Type your personal quiz message here]</p>
+  <div id="quiz">
+    <p>1. Name of your boyfriend (numbers only)</p>
+    <button onclick="checkQuiz(this, '12914')">12914</button>
+    <button onclick="checkQuiz(this, 'wrong')">Option 2</button>
+    <button onclick="checkQuiz(this, 'wrong')">Option 3</button>
+
+    <p>2. [Customizable Question]</p>
+    <button onclick="checkQuiz(this, 'custom1')">Option 1</button>
+    <button onclick="checkQuiz(this, 'custom2')">Option 2</button>
+    <button onclick="checkQuiz(this, 'custom3')">Option 3</button>
+
+    <p>3. [Customizable Question]</p>
+    <button onclick="checkQuiz(this, 'custom1')">Option 1</button>
+    <button onclick="checkQuiz(this, 'custom2')">Option 2</button>
+    <button onclick="checkQuiz(this, 'custom3')">Option 3</button>
+
+    <p>4. [Customizable Question]</p>
+    <button onclick="checkQuiz(this, 'custom1')">Option 1</button>
+    <button onclick="checkQuiz(this, 'custom2')">Option 2</button>
+    <button onclick="checkQuiz(this, 'custom3')">Option 3</button>
+  </div>
+  <p id="quizMsg"></p>
+  <a id="finalLink" href="https://photos.app.goo.gl/z78QTTomnUixgxhz7" target="_blank" style="display:none;">Click here for your surprise 🎁</a>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
